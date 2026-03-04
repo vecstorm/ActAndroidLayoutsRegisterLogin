@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">RA_1ACT1_VictorMillan</string>
+    <string name="GoToSecondPag">Go To Second Pag</string>
+    <string name="button">Button</string>
+    <string name="GoToTerceraPag">Thirth Page</string>
+    <string name="hola_kotlin">hola Kotlin</string>
+    <string name="textview">TextView</string>
+    <string name="Hello">hola</string>
+    <string name="World">Mundo</string>
+    <string name="back_to_mainmenu">Back to First Page</string>
+    <string name="LogCatButton">LogCat</string>
+    <string name="ToastButton">Toast</string>
+</resources>
